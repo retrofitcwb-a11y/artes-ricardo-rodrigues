@@ -4,18 +4,20 @@ Sistema de artes do Ricardo Rodrigues, sem custo: sem Canva, sem créditos de IA
 Tudo aqui é texto + HTML + CSS. A imagem final é gerada na máquina com o
 navegador headless (Chromium), em PNG 1080×1440 (formato 4:5 do Instagram).
 
-> **Status do envio ao GitHub (4 dez 2026): PENDENTE — nada foi enviado.**
-> O repositório dedicado `artes-ricardo-rodrigues` não pôde ser criado: o
-> GitHub recusou a criação (`403 Resource not accessible by integration`).
-> A tentativa de enviar esta pasta `artes/` para `retrofitcwb-a11y/rota-sul-site-`
-> (branch `main`) também foi recusada, nos dois caminhos de escrita do
-> conector (`push_files` e `create_or_update_file`, ambos 403). Leitura
-> funciona — o repositório foi verificado, só tem um README. Falta liberar a
-> escrita: na instalação do app Muse no GitHub, conceder permissão de
-> Conteúdo (leitura e escrita) para o repositório. Depois disso, basta rodar
-> o envio de novo com os mesmos arquivos — nada precisa ser refeito.
-> Quando a conta tiver permissão para criar repositórios, pode-se mover esta
-> pasta `artes/` inteira para o repositório novo `artes-ricardo-rodrigues`.
+> **Status do envio ao GitHub (5 dez 2026): FUNCIONANDO ✅**
+> Repositório: https://github.com/retrofitcwb-a11y/artes-ricardo-rodrigues
+> O app Meta Muse AI foi reinstalado com permissão de Conteúdo (leitura e
+> escrita) e o repositório foi criado pelo Ricardo. README, posts.json,
+> generate.py/sh e os 4 templates já foram enviados. Criar repositório novo
+> pelo Muse continua bloqueado pelo GitHub (403) — repositório novo precisa
+> ser criado à mão no github.com.
+>
+> **Autonomia:** o workflow `.github/workflows/gerar-artes.yml` roda no
+> GitHub Actions a cada mudança em `posts.json`, `generate.py` ou
+> `templates/` — gera os 21 PNGs do Lote 1 com Pillow e commita em
+> `output/` sozinho. Para mudar um texto, basta editar o `posts.json`
+> direto no GitHub; as artes se regeneram sem precisar da Star nem do
+> Canva.
 
 ## Identidade
 
